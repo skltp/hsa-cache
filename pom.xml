@@ -33,23 +33,23 @@
     <doclint>none</doclint>
     <additionalparam>-Xdoclint:none</additionalparam>
 
-    <!-- TODO: REGULARLY CHECK CURRENTNESS OF DEPS -#- DEPENDENCY CURRENTNESS LAST CHECKED: APR 2026. -->
+    <!-- TODO: REGULARLY CHECK CURRENTNESS OF DEPS -#- DEPENDENCY CURRENTNESS LAST CHECKED: SEP 2026. -->
 
     <!-- Plugins -->
-    <maven-compiler-plugin.version>3.15.0</maven-compiler-plugin.version> <!-- FEB 2026 -->
-    <maven-assembly-plugin.version>3.8.0</maven-assembly-plugin.version> <!-- NOV 2025. Latest as of APR 2026. -->
-    <maven-surefire-plugin.version>3.5.5</maven-surefire-plugin.version> <!-- FEB 2026 -->
-    <exec-maven-plugin.version>3.6.3</exec-maven-plugin.version> <!-- DEC 2025. Latest as of APR 2026. -->
+    <maven-compiler-plugin.version>3.16.0</maven-compiler-plugin.version> <!-- SEP 2026 -->
+    <maven-assembly-plugin.version>3.8.0</maven-assembly-plugin.version> <!-- NOV 2025. Latest as of SEP 2026. -->
+    <maven-surefire-plugin.version>3.5.6</maven-surefire-plugin.version> <!-- MAY 2026 -->
+    <exec-maven-plugin.version>3.6.3</exec-maven-plugin.version> <!-- DEC 2025. Latest as of SEP 2026. -->
 
     <!-- Dependencies -->
-    <spring-framework.version>6.2.17</spring-framework.version> <!-- MAR 2026 -->
-    <commons-cli.version>1.11.0</commons-cli.version> <!-- NOV 2025. Latest as of APR 2026. -->
-    <commons-lang.version>3.20.0</commons-lang.version> <!-- NOV 2025. Latest as of APR 2026. -->
-    <slf4j.version>2.0.17</slf4j.version> <!-- FEB 2025. Latest as of APR 2026. -->
+    <spring-framework.version>6.2.19</spring-framework.version> <!-- JUN 2026 -->
+    <commons-cli.version>1.11.0</commons-cli.version> <!-- NOV 2025. Latest as of SEP 2026. -->
+    <commons-lang.version>3.20.0</commons-lang.version> <!-- NOV 2025. Latest as of SEP 2026. -->
+    <slf4j.version>2.0.18</slf4j.version> <!-- MAY 2026. -->
 
     <!-- Test dependencies -->
-    <jacoco.plugin.version>0.8.14</jacoco.plugin.version> <!-- OCT 2025. Latest as of APR 2026. -->
-    <junit.jupiter.version>5.14.3</junit.jupiter.version> <!-- FEB 2026 -->
+    <jacoco.plugin.version>0.8.15</jacoco.plugin.version> <!-- JUN 2026. -->
+    <junit.jupiter.version>5.14.4</junit.jupiter.version> <!-- APR 2026 -->
   </properties>
 
   <dependencyManagement>
