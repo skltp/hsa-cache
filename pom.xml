@@ -27,7 +27,7 @@
 
   <properties>
     <!-- Project -->
-    <maven.compiler.release>17</maven.compiler.release>
+    <maven.compiler.release>25</maven.compiler.release>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
     <doclint>none</doclint>
@@ -42,10 +42,10 @@
     <exec-maven-plugin.version>3.6.3</exec-maven-plugin.version> <!-- DEC 2025. Latest as of SEP 2026. -->
 
     <!-- Dependencies -->
-    <spring-framework.version>6.2.19</spring-framework.version> <!-- JUN 2026 -->
+    <spring-framework.version>7.1.0</spring-framework.version> <!-- Spring Boot 4.2.0 -->
     <commons-cli.version>1.11.0</commons-cli.version> <!-- NOV 2025. Latest as of SEP 2026. -->
-    <commons-lang.version>3.20.0</commons-lang.version> <!-- NOV 2025. Latest as of SEP 2026. -->
-    <slf4j.version>2.0.18</slf4j.version> <!-- MAY 2026. -->
+    <commons-lang.version>3.21.0</commons-lang.version> <!-- Spring Boot 4.2.0 -->
+    <slf4j.version>2.0.20</slf4j.version> <!-- Spring Boot 4.2.0 -->
 
     <!-- Test dependencies -->
     <jacoco.plugin.version>0.8.15</jacoco.plugin.version> <!-- JUN 2026. -->
@@ -138,6 +138,10 @@
       <plugin>
         <artifactId>maven-compiler-plugin</artifactId>
         <version>${maven-compiler-plugin.version}</version>
+      </plugin>
+      <plugin>
+        <artifactId>maven-surefire-plugin</artifactId>
+        <version>${maven-surefire-plugin.version}</version>
       </plugin>
     </plugins>
   </build>

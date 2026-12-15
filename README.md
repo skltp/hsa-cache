@@ -8,6 +8,11 @@ Projektet består av två delar.
 
 Dessa finns också färdigpaketerade i form av en jar-fil och en zip-fil [här](https://repo.ntjp.se/service/rest/repository/browse/SKLTP-Releases/se/skltp/hsa-cache/hsa-cache/)
 
+Biblioteket byggs för och kräver Java 25. Spring Framework 7.1.0 är valt
+för att matcha Spring Boot 4.2.0. Konsumerande applikationer bör samordna
+sina Spring-beroenden med denna version. Camel 4.24 använder samma Spring-bas;
+den senaste LTS-serien Camel 4.22 använder Spring Boot 4.1.
+
 Följande skript kan användas för att köra applikationen:
 
 source [path till environment filen]/environment
